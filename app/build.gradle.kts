@@ -55,6 +55,8 @@ dependencies {
     ksp(libs.androidx.room.compiler)
     implementation("com.google.code.gson:gson:2.10.1")
     testImplementation(libs.junit)
+    androidTestImplementation(libs.androidx.test.core)
+    androidTestImplementation(libs.androidx.test.runner)
     androidTestImplementation(libs.androidx.junit)
     androidTestImplementation(libs.androidx.espresso.core)
     androidTestImplementation(platform(libs.androidx.compose.bom))

@@ -9,5 +9,9 @@ data class NudgeTask(
     val id: Int = 0,
     val name: String,
     val frequency: String,
-    var isDone: Boolean = false
+    val hour: Int = 8,
+    val minute: Int = 0,
+    val dayOfWeek: Int? = null,
+    val dayOfMonth: Int? = null,
+    val isDone: Boolean = false
 )

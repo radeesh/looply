@@ -5,7 +5,7 @@ import androidx.room.Database
 import androidx.room.Room
 import androidx.room.RoomDatabase
 
-@Database(entities = [NudgeTask::class], version = 1, exportSchema = false)
+@Database(entities = [NudgeTask::class], version = 3, exportSchema = false)
 abstract class LooplyDatabase : RoomDatabase() {
     abstract fun taskDao(): TaskDao
 
@@ -19,7 +19,9 @@ abstract class LooplyDatabase : RoomDatabase() {
                     context.applicationContext,
                     LooplyDatabase::class.java,
                     "looply_database"
-                ).build()
+                )
+                    .fallbackToDestructiveMigration()
+                    .build()
                 INSTANCE = instance
                 instance
             }
